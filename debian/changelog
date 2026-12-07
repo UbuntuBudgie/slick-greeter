@@ -1,3 +1,17 @@
+slick-greeter (2.2.13-1) unstable; urgency=medium
+
+  * New upstream release
+    - background: start on the user's background
+    - session selector: always close the menu after selection
+    - hidpi: lower the automatic detection limit to 144 DPI
+    - translation updates
+  * Fix groff lintian warnings
+    groff-messages.patch
+  * Packaging changes
+    - d/watch update to version 5
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Mon, 07 Dec 2026 20:42:55 +0000
+
 slick-greeter (2.2.7-1) unstable; urgency=medium
 
   * New upstream release

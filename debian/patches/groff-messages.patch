@@ -1,0 +1,20 @@
+Author: David Mohammed <fossfreedom@ubuntu.com>
+Last-Update: 2026-12-07
+Description: [PATCH] Correct groff linitian warnings
+Forwarded: https://github.com/linuxmint/slick-greeter/pull/302
+
+--- slick-greeter-2.2.13.orig/data/slick-greeter.8
++++ slick-greeter-2.2.13/data/slick-greeter.8
+@@ -24,10 +24,9 @@ Run the greeter in a test mode inside th
+ .B \-?, \-\-help
+ Show help options.
+ .SH Configuration File-Format
+-.TP
+-.TP
++.PP
+ .B /etc/lightdm/slick-greeter.conf
+-.TP
++.PP
+ Available configuration options are listed below.
+ .TP
+ .B background=
